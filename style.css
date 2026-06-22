@@ -1,0 +1,20 @@
+body {
+    height:3000px;
+}
+.s1 {
+    height: 80px;
+    width: 300px;
+    background-color: rgb(198, 199, 132);
+    padding: 5px;
+    margin: 10px;
+    position: sticky;
+    top:0px;
+}
+.c1 {
+    height: 1200px;
+    width: 300px;
+    background-color: rgb(132, 197, 199);
+    padding: 10px;
+    margin: 10px;
+
+}
